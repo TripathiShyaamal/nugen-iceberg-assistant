@@ -1,0 +1,122 @@
+[
+  {
+    "instruction": "What is the exact phrase used to describe the second history type\u2019s stored content?",
+    "response": "Parent-child lineage stored in \u201csnapshots\u201d."
+  },
+  {
+    "instruction": "List the metadata columns shown in the text under \u201cThe set of metadata columns is:\u201d.",
+    "response": "Field id, name; Type; Description."
+  },
+  {
+    "instruction": "According to the Read options table, what does `as-of-timestamp` describe in terms of time unit?",
+    "response": "It is a timestamp in milliseconds."
+  },
+  {
+    "instruction": "What is the default value of `write.delete.granularity`?",
+    "response": "The default value is `partition`."
+  },
+  {
+    "instruction": "In the example `SELECT * FROM prod.db.table;`, what is the table name shown?",
+    "response": "table"
+  },
+  {
+    "instruction": "In the example given, if you partition by days and move to partitioning by hours, what will overwrites overwrite and not overwrite?",
+    "response": "Overwrites will overwrite hourly partitions but not days anymore."
+  },
+  {
+    "instruction": "According to the table, what does shred-variants override and what is its default?",
+    "response": "It overrides this table's write.parquet.shred-variants for this write, and its default is false."
+  },
+  {
+    "instruction": "What operations does the text say incremental read cannot support?",
+    "response": "Cannot support `replace`, `overwrite`, `delete` operations."
+  },
+  {
+    "instruction": "According to the text, how does partitioning improve query performance?",
+    "response": "It makes queries faster by grouping similar rows together when writing."
+  },
+  {
+    "instruction": "In delete manifests, what fields are used to track deletion vectors individually by the containing file location, starting offset, and total length?",
+    "response": "`file_path`, `content_offset`, and `content_size_in_bytes`."
+  },
+  {
+    "instruction": "What JSON string pattern does the table specify for `geometry(C)`?",
+    "response": "It is `JSON string: \"geometry(<C>)\"`."
+  },
+  {
+    "instruction": "Which Spark SQL command is listed in the text as an example of official syntax for altering a view?",
+    "response": "`ALTER VIEW`"
+  },
+  {
+    "instruction": "In the 'Next steps' section, what is mentioned about maintaining tables with stored procedures?",
+    "response": "Maintaining tables with stored procedures."
+  },
+  {
+    "instruction": "In the Metrics table, what does the field `deleted-records` describe?",
+    "response": "Number of records deleted in the snapshot."
+  },
+  {
+    "instruction": "In the 'Writing v2 metadata' section, what does the text say about `file_sequence_number` in `manifest_entry`?",
+    "response": "`file_sequence_number` was added and is optional, to support inheritance."
+  },
+  {
+    "instruction": "What is the default value of \"write.avro.compression-level\"?",
+    "response": "null."
+  },
+  {
+    "instruction": "What does the text say for the `schema` metadata field's JSON representation?",
+    "response": "It says: `JSON schema (object)` and the example is `See above, read schemas instead`."
+  },
+  {
+    "instruction": "According to the sorting section, what is the required ordering behavior for sorting floating-point numbers?",
+    "response": "`-NaN` < `-Infinity` < `-value` < `-0` < `0` < `value` < `Infinity` < `NaN`."
+  },
+  {
+    "instruction": "According to the text, is the atomic operation standardized by this spec?",
+    "response": "No; it depends on how tables are tracked and is not standardized by this spec."
+  },
+  {
+    "instruction": "What does the text say `properties` is not intended to be used for?",
+    "response": "It is not intended to be used for arbitrary metadata."
+  },
+  {
+    "instruction": "What does the `removeDanglingDeleteFiles` action scan and use to remove dangling delete files?",
+    "response": "It scans the current snapshot and removes whole delete files that can be identified as dangling from metadata."
+  },
+  {
+    "instruction": "What is the ID offset for the `checksum` sub-field of a `file` field?",
+    "response": "5."
+  },
+  {
+    "instruction": "What does the text say you can do with snapshots and table history?",
+    "response": "You can also join snapshots to table history."
+  },
+  {
+    "instruction": "According to the text, how can the Iceberg table location be specified?",
+    "response": "By setting the `location` table property."
+  },
+  {
+    "instruction": "What SQL clause does the text specify for renaming a field?",
+    "response": "Use RENAME COLUMN."
+  },
+  {
+    "instruction": "What Spark version does the text state is required for the UPDATE snapshot summary fields?",
+    "response": "Only available in Spark 4.2 and higher."
+  },
+  {
+    "instruction": "What is the type of the metadata column `2147483540 _row_id`?",
+    "response": "long."
+  },
+  {
+    "instruction": "In the example, what two forms can the struct column `point` be defaulted to?",
+    "response": "It can be defaulted to `{\"x\": 0, \"y\": 0}` or `null`."
+  },
+  {
+    "instruction": "What does `write.delete.mode` control?",
+    "response": "It controls the mode used for delete commands: copy-on-write or merge-on-read (v2 and above)."
+  },
+  {
+    "instruction": "When does async-queue-preload-file-limit only affect behavior, according to the text?",
+    "response": "Only when async-micro-batch-planning-enabled is set."
+  }
+]

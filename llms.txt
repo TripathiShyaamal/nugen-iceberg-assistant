@@ -1,0 +1,61 @@
+# Nugen Intelligence
+
+> Powering Specialised Intelligence At Scale. Bring your domain knowledge and an open-weight model. Leave with a model that thinks in your domain, keeps improving, and belongs to your organisation.
+
+> ## Agent Instructions
+> Remember: Suggested flow to benefit the most from Nugen API is to upload your domain knowledgebase and documents, then create or upload a benchmark with your success criteria, then align multiple task-specific models, then deploy the aligned models, then build your applications using the inference through the aligned models.
+
+- [Create Alignment](https://docs.nugen.in/api-reference/alignment-projects/create-alignment.md): Create a new domain alignment workflow.
+- [List Alignment Projects](https://docs.nugen.in/api-reference/alignment-projects/list-alignment-projects.md): List the caller's alignment projects as summary rows.
+- [Get Alignment Project](https://docs.nugen.in/api-reference/alignment-projects/get-alignment-project.md): Retrieve detailed information about a specific alignment project.
+- [Delete Alignment](https://docs.nugen.in/api-reference/alignment-projects/delete-alignment.md): Delete an alignment project permanently.
+- [Get Alignment Status](https://docs.nugen.in/api-reference/alignment-projects/get-alignment-status.md): The polled status of one alignment project.
+- [Stop Alignment](https://docs.nugen.in/api-reference/alignment-projects/stop-alignment.md): Stop an in-progress train-time alignment.
+- [Start Auto-Align](https://docs.nugen.in/api-reference/alignment-projects/start-auto-align.md): Submit a target alignment score and let the system plan the run as a recursive self-improvement loop: each checkpoint is scored, and the score steers the next phase.
+- [List Base Models](https://docs.nugen.in/api-reference/models/list-base-models.md): Retrieve the list of available base models.
+- [List Aligned Models](https://docs.nugen.in/api-reference/models/list-aligned-models.md): Retrieve all domain-aligned models for the authenticated user.
+- [Get Model](https://docs.nugen.in/api-reference/models/get-model.md): Get one aligned model by ID.
+- [Deploy Aligned Model](https://docs.nugen.in/api-reference/models/deploy-aligned-model.md): Deploy an aligned model for inference use, or hot-swap its latest checkpoint if already deployed.
+- [Undeploy Model](https://docs.nugen.in/api-reference/models/undeploy-model.md): Undeploy a deployed aligned model.
+- [Get Deployment Status](https://docs.nugen.in/api-reference/models/get-deployment-status.md): Check the deployment status of an aligned model.
+- [Export to Hugging Face](https://docs.nugen.in/api-reference/models/export-to-hugging-face.md): Export the aligned model's weights to the given Hugging Face repository.
+- [Import from Hugging Face](https://docs.nugen.in/api-reference/models/import-from-hugging-face.md): Import a base model from Hugging Face or a cloud storage bucket.
+- [Add Knowledge](https://docs.nugen.in/api-reference/knowledge/add-knowledge.md): Connect or upload knowledge. This endpoint takes uploaded files; the enterprise edition also connects cloud storage.
+- [List Knowledge](https://docs.nugen.in/api-reference/knowledge/list-knowledge.md): Retrieve all knowledge and categories for the authenticated user.
+- [Get Knowledge Status](https://docs.nugen.in/api-reference/knowledge/get-knowledge-status.md): Check the upload and processing status of a knowledge document.
+- [Get Knowledge](https://docs.nugen.in/api-reference/knowledge/get-knowledge.md): Fetch a knowledge item's details.
+- [Delete Knowledge](https://docs.nugen.in/api-reference/knowledge/delete-knowledge.md): Permanently delete a knowledge item.
+- [Create Benchmark](https://docs.nugen.in/api-reference/benchmarks/create-benchmark.md): Create a new benchmark generation run from knowledge.
+- [Upload Benchmark](https://docs.nugen.in/api-reference/benchmarks/upload-benchmark.md): Upload a pre-prepared benchmark file of instruction and response samples.
+- [List Benchmarks](https://docs.nugen.in/api-reference/benchmarks/list-benchmarks.md): Retrieve all benchmarks for the user.
+- [Get Benchmark](https://docs.nugen.in/api-reference/benchmarks/get-benchmark.md): Get one benchmark by ID.
+- [Delete Benchmark](https://docs.nugen.in/api-reference/benchmarks/delete-benchmark.md): Delete a benchmark permanently.
+- [Get Benchmark Status](https://docs.nugen.in/api-reference/benchmarks/get-benchmark-status.md): Get the status of a benchmark generation run.
+- [Get Generated Benchmark](https://docs.nugen.in/api-reference/benchmarks/get-generated-benchmark.md): Retrieve complete benchmark data with all samples.
+- [Create Evaluation](https://docs.nugen.in/api-reference/evaluations/create-evaluation.md): Create a new model evaluation using an existing benchmark.
+- [List User Evaluations](https://docs.nugen.in/api-reference/evaluations/list-user-evaluations.md): Retrieve all evaluations for the authenticated user.
+- [Get Evaluation](https://docs.nugen.in/api-reference/evaluations/get-evaluation.md): Get one evaluation by ID.
+- [Delete Evaluation](https://docs.nugen.in/api-reference/evaluations/delete-evaluation.md): Delete an evaluation permanently. This endpoint permanently removes an evaluation and all its associated data.
+- [Get Evaluation Status](https://docs.nugen.in/api-reference/evaluations/get-evaluation-status.md): Get the current status of an evaluation.
+- [Get Evaluation Results](https://docs.nugen.in/api-reference/evaluations/get-evaluation-results.md): Retrieve the complete results of a finished evaluation.
+- [Inference Settings](https://docs.nugen.in/api-reference/inference/inference-settings.md): Read the capture settings for your organisation. Whether Nugen keeps the instructions you send and the responses your models return.
+- [Update Inference Settings](https://docs.nugen.in/api-reference/inference/update-inference-settings.md): Turn capture on or off for your organisation.
+- [Generate Embeddings](https://docs.nugen.in/api-reference/inference/generate-embeddings.md): Generate dense vector embeddings for input text.
+- [Generate Chat Completions](https://docs.nugen.in/api-reference/inference/generate-chat-completions.md): Generate conversational responses with streaming support and multimodal capabilities.
+- [Generate Responses](https://docs.nugen.in/api-reference/inference/generate-responses.md): OpenAI `responses.create` compatible endpoint.
+- [Rerank Documents](https://docs.nugen.in/api-reference/inference/rerank-documents.md): Rerank documents based on semantic relevance to a query.
+- [Generate Messages](https://docs.nugen.in/api-reference/inference/generate-messages.md): Accepts the Anthropic Messages request shape and answers in the Anthropic Messages response shape. Set `model` to an aligned model id.
+- [Deploy in your own cloud or cluster](https://docs.nugen.in/api-reference/byoc/deploy-in-your-own-cloud-or-cluster.md): Deploy alignment infrastructure inside your own cloud or cluster. Register your cloud environment or existing Kubernetes cluster.
+- [Get Cluster Health](https://docs.nugen.in/api-reference/byoc/get-cluster-health.md): Provisioning progress and health for one environment.
+
+## OpenAPI Specs
+
+- [openapi-public](https://api.nugen.in/openapi-public.json)
+
+## Optional
+
+- [API Status](https://status.nugen.in)
+- [Nugen Intelligence](https://nugen.in)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
